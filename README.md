@@ -129,7 +129,7 @@ Environment variables (or a local `.env`, see [`.env.example`](.env.example)):
 | `NOTES_CHAT_MODEL` | `llama3.2:3b` | Answer model |
 | `NOTES_EMBED_MODEL` | `nomic-embed-text` | Embedding model (changing it re-embeds everything) |
 | `NOTES_LLM_PROVIDER` | `ollama` | Set to `anthropic` to opt in to the cloud |
-| `NOTES_CLOUD_MODEL` | `claude-haiku-4-5` | Cloud model id |
+| `NOTES_CLOUD_MODEL` | `claude-haiku-5-5` | Cloud model id |
 
 ## Development
 

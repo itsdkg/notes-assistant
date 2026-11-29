@@ -37,7 +37,7 @@ class Settings:
     embed_model: str = field(default_factory=lambda: _env("NOTES_EMBED_MODEL", "nomic-embed-text"))
     # "ollama" (default) or "anthropic". The cloud path also needs ANTHROPIC_API_KEY.
     provider: str = field(default_factory=lambda: _env("NOTES_LLM_PROVIDER", "ollama"))
-    cloud_model: str = field(default_factory=lambda: _env("NOTES_CLOUD_MODEL", "claude-haiku-4-5"))
+    cloud_model: str = field(default_factory=lambda: _env("NOTES_CLOUD_MODEL", "claude-haiku-5-5"))
     chunk_chars: int = 1200
     top_k: int = 6
 
