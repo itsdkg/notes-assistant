@@ -1,0 +1,1027 @@
+{
+  "date": "2026-11-29T15:34:04",
+  "questions": 49,
+  "answerable": 45,
+  "embed_model": "nomic-embed-text",
+  "chat_model": "llama3.2:3b",
+  "retrieval": {
+    "BM25 only": {
+      "hit@1": 0.7777777777777778,
+      "hit@3": 0.8444444444444444,
+      "hit@5": 0.9111111111111111,
+      "mrr": 0.8266666666666668,
+      "ms_per_query": 0.1539464289208456,
+      "direct": {
+        "hit@1": 0.9655172413793104,
+        "hit@3": 0.9655172413793104,
+        "hit@5": 1.0,
+        "mrr": 0.9724137931034482
+      },
+      "paraphrase": {
+        "hit@1": 0.4375,
+        "hit@3": 0.625,
+        "hit@5": 0.75,
+        "mrr": 0.5625
+      }
+    },
+    "Vector only": {
+      "hit@1": 0.9111111111111111,
+      "hit@3": 0.9777777777777777,
+      "hit@5": 0.9777777777777777,
+      "mrr": 0.9444444444444444,
+      "ms_per_query": 6.781968531051499,
+      "direct": {
+        "hit@1": 0.9655172413793104,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr": 0.9827586206896551
+      },
+      "paraphrase": {
+        "hit@1": 0.8125,
+        "hit@3": 0.9375,
+        "hit@5": 0.9375,
+        "mrr": 0.875
+      }
+    },
+    "Hybrid (RRF)": {
+      "hit@1": 0.9111111111111111,
+      "hit@3": 0.9333333333333333,
+      "hit@5": 0.9777777777777777,
+      "mrr": 0.9333333333333333,
+      "ms_per_query": 8.305603734512186,
+      "direct": {
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr": 1.0
+      },
+      "paraphrase": {
+        "hit@1": 0.75,
+        "hit@3": 0.8125,
+        "hit@5": 0.9375,
+        "mrr": 0.8125
+      }
+    },
+    "Hybrid + feature rerank (default)": {
+      "hit@1": 0.8888888888888888,
+      "hit@3": 0.9555555555555556,
+      "hit@5": 1.0,
+      "mrr": 0.9322222222222223,
+      "ms_per_query": 7.9345357145791,
+      "direct": {
+        "hit@1": 0.9655172413793104,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr": 0.9827586206896551
+      },
+      "paraphrase": {
+        "hit@1": 0.75,
+        "hit@3": 0.875,
+        "hit@5": 1.0,
+        "mrr": 0.840625
+      }
+    },
+    "Hybrid + LLM rerank": {
+      "hit@1": 0.9111111111111111,
+      "hit@3": 0.9777777777777777,
+      "hit@5": 0.9777777777777777,
+      "mrr": 0.9439153439153439,
+      "ms_per_query": 858.0137108778106,
+      "direct": {
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr": 1.0
+      },
+      "paraphrase": {
+        "hit@1": 0.75,
+        "hit@3": 0.9375,
+        "hit@5": 0.9375,
+        "mrr": 0.8422619047619048
+      }
+    }
+  },
+  "subsets": {
+    "direct": 29,
+    "paraphrase": 16
+  },
+  "answers": {
+    "citation_accuracy": 0.9555555555555556,
+    "model_citation_accuracy": 0.9111111111111111,
+    "citation_precision": 0.9296296296296297,
+    "uncited_answers": 1,
+    "keyword_accuracy": 0.9555555555555556,
+    "unanswerable_declined": "4/4",
+    "avg_seconds": 0.6804081632653062
+  },
+  "answer_rows": [
+    {
+      "q": "When is the shared water tap at the garden turned off for the winter?",
+      "expected": [
+        "Projects/Community Garden.md"
+      ],
+      "cited": [
+        "Projects/Community Garden.md"
+      ],
+      "model_cited": [
+        "Projects/Community Garden.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.32,
+      "answer": "According to [1], the shared water tap is switched off from 1 November to 31 March to stop the pipe from freezing."
+    },
+    {
+      "q": "How many raised plots does the community garden have?",
+      "expected": [
+        "Projects/Community Garden.md"
+      ],
+      "cited": [
+        "Projects/Community Garden.md"
+      ],
+      "model_cited": [
+        "Projects/Community Garden.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.32,
+      "answer": "The community garden has 14 raised plots. [1] [1]"
+    },
+    {
+      "q": "What did the committee decide about the plot fee for next season?",
+      "expected": [
+        "Meetings/2026-11-12 Garden Committee.md"
+      ],
+      "cited": [
+        "Meetings/2026-11-12 Garden Committee.md"
+      ],
+      "model_cited": [
+        "Meetings/2026-11-12 Garden Committee.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.55,
+      "answer": "The plot fee for the 2027 season will remain at 35. [1] This decision was made by the Garden Committee on 12 November 2026 [1]."
+    },
+    {
+      "q": "What is the deadline for the city green grant?",
+      "expected": [
+        "Meetings/2026-11-12 Garden Committee.md"
+      ],
+      "cited": [
+        "Meetings/2026-11-12 Garden Committee.md"
+      ],
+      "model_cited": [
+        "Meetings/2026-11-12 Garden Committee.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.35,
+      "answer": "The deadline for the city's small green grant is 15 January [1]."
+    },
+    {
+      "q": "Who leads the Saturday garden work session?",
+      "expected": [
+        "Projects/Community Garden.md",
+        "People/Contacts Overview.md"
+      ],
+      "cited": [
+        "Projects/Community Garden.md"
+      ],
+      "model_cited": [
+        "Projects/Community Garden.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.27,
+      "answer": "Mara leads the Saturday garden work session from 9:00 to 11:00 [1]."
+    },
+    {
+      "q": "When does the bike repair drop-in take place?",
+      "expected": [
+        "Projects/Bike Repair Workshop.md"
+      ],
+      "cited": [
+        "Projects/Bike Repair Workshop.md"
+      ],
+      "model_cited": [
+        "Projects/Bike Repair Workshop.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.44,
+      "answer": "The bike repair drop-in takes place on the first Sunday of the month from 14:00 to 17:00 in the community hall basement. [1] [1]"
+    },
+    {
+      "q": "What is the most common problem people bring to the bike workshop?",
+      "expected": [
+        "Projects/Bike Repair Workshop.md"
+      ],
+      "cited": [
+        "Projects/Bike Repair Workshop.md"
+      ],
+      "model_cited": [
+        "Projects/Bike Repair Workshop.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.5,
+      "answer": "According to [1], the most common problem people bring to the bike workshop is flat tyres, which account for about half of all visits."
+    },
+    {
+      "q": "At what time do the nightly server snapshots run?",
+      "expected": [
+        "Projects/Home Server Setup.md"
+      ],
+      "cited": [
+        "Projects/Home Server Setup.md"
+      ],
+      "model_cited": [
+        "Projects/Home Server Setup.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.37,
+      "answer": "The nightly server snapshots run at 02:30. [1] [1]"
+    },
+    {
+      "q": "Where is the off-site backup disk kept?",
+      "expected": [
+        "Projects/Home Server Setup.md"
+      ],
+      "cited": [
+        "Projects/Home Server Setup.md"
+      ],
+      "model_cited": [
+        "Projects/Home Server Setup.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.43,
+      "answer": "The off-site backup disk is kept at the user's sister's flat. [1] [1]"
+    },
+    {
+      "q": "Why did the backup fail this week?",
+      "expected": [
+        "Daily/2026-11-19.md"
+      ],
+      "cited": [
+        "Daily/2026-11-19.md"
+      ],
+      "model_cited": [
+        "Daily/2026-11-19.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.38,
+      "answer": "According to [2], the home server snapshot failed this week because the external disk was full."
+    },
+    {
+      "q": "How many copies of the newsletter does the print shop make normally?",
+      "expected": [
+        "Projects/Neighborhood Newsletter.md"
+      ],
+      "cited": [
+        "Projects/Neighborhood Newsletter.md"
+      ],
+      "model_cited": [
+        "Projects/Neighborhood Newsletter.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.34,
+      "answer": "According to [1], the print shop normally prints 200 copies of the newsletter on recycled paper for about 18 per issue."
+    },
+    {
+      "q": "What changes for the December newsletter issue?",
+      "expected": [
+        "Meetings/2026-11-19 Newsletter Sync.md"
+      ],
+      "cited": [
+        "Meetings/2026-11-19 Newsletter Sync.md",
+        "Daily/2026-11-19.md",
+        "People/Contacts Overview.md"
+      ],
+      "model_cited": [
+        "Meetings/2026-11-19 Newsletter Sync.md",
+        "Daily/2026-11-19.md",
+        "People/Contacts Overview.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 0.3333333333333333,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 1.21,
+      "answer": "Here are the changes for the December newsletter issue: [1]\n\n* The December issue will be a double issue with a winter events calendar [1].\n* The print run will increase from 200 to 240 copies for December only [1].\n* The deadline for text submission will move to Monday, 7 December, due to the holiday [1].\n* The layout will happen on Wednesday, as per Jonas' schedule [6].\n* The home server snapshot will be checked again, as the external disk was full last night [2]."
+    },
+    {
+      "q": "How long should the lentil soup simmer?",
+      "expected": [
+        "Recipes/Lentil Soup.md"
+      ],
+      "cited": [
+        "Recipes/Lentil Soup.md"
+      ],
+      "model_cited": [
+        "Recipes/Lentil Soup.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.31,
+      "answer": "According to source [1], the lentil soup should simmer for 20 minutes until the lentils fall apart."
+    },
+    {
+      "q": "What ingredient keeps the lentil soup from tasting flat?",
+      "expected": [
+        "Recipes/Lentil Soup.md"
+      ],
+      "cited": [
+        "Recipes/Lentil Soup.md"
+      ],
+      "model_cited": [
+        "Recipes/Lentil Soup.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.47,
+      "answer": "The ingredient that keeps the lentil soup from tasting flat is the lemon. [1] According to [1], the lemon at the end of the soup matters, and without it, the soup tastes flat."
+    },
+    {
+      "q": "How do I feed my sourdough starter?",
+      "expected": [
+        "Recipes/Sourdough Starter.md"
+      ],
+      "cited": [
+        "Recipes/Sourdough Starter.md"
+      ],
+      "model_cited": [],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.74,
+      "answer": "To feed your sourdough starter, discard all but 50g of the starter and add 50g of flour and 50g of water. [1] This is the recommended feeding routine for a 100% hydration starter kept on the counter. [1] In the fridge, the starter only needs to be fed once a week. [1]"
+    },
+    {
+      "q": "What goes into the stir fry sauce?",
+      "expected": [
+        "Recipes/Weeknight Stir Fry.md"
+      ],
+      "cited": [
+        "Recipes/Weeknight Stir Fry.md"
+      ],
+      "model_cited": [
+        "Recipes/Weeknight Stir Fry.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 4.37,
+      "answer": "According to [1], the stir fry sauce consists of 3 tbsp soy sauce, 1 tbsp rice vinegar, 1 tsp sesame oil, 1 tsp honey, 1 tsp cornflour, and a splash of water."
+    },
+    {
+      "q": "What rating did I give the novel about the apple orchard?",
+      "expected": [
+        "Books/The Quiet Orchard.md"
+      ],
+      "cited": [
+        "Books/The Quiet Orchard.md"
+      ],
+      "model_cited": [
+        "Books/The Quiet Orchard.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 2.9,
+      "answer": "You gave the novel \"The Quiet Orchard\" a rating of 4 out of 5. [2] [2]"
+    },
+    {
+      "q": "What is the best way to start a new habit according to my notes?",
+      "expected": [
+        "Books/Notes on Habit Formation.md"
+      ],
+      "cited": [
+        "Books/Notes on Habit Formation.md"
+      ],
+      "model_cited": [
+        "Books/Notes on Habit Formation.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 3.94,
+      "answer": "According to your notes, the best way to start a new habit is to make it small, with a starting point of two minutes. [1] This approach is recommended in [1] Notes on Habit Formation > Key ideas."
+    },
+    {
+      "q": "What is the budget for the Lisbon trip?",
+      "expected": [
+        "Travel/Lisbon Trip Plan.md"
+      ],
+      "cited": [
+        "Travel/Lisbon Trip Plan.md"
+      ],
+      "model_cited": [
+        "Travel/Lisbon Trip Plan.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 1.05,
+      "answer": "The total budget for the Lisbon trip is approximately 900 for two people, excluding flights. [1] This includes:\n\n* 450 for the flat\n* 300 for food\n* 150 for transport and museums [1]\n\nA 72-hour transport card covers trams and the metro, which is included in the 150 for transport. [1] [1]\n\nNote that the budget for the trip is not explicitly stated in the amount of money, but rather the total budget for the trip is given."
+    },
+    {
+      "q": "What is planned for the second day in Lisbon?",
+      "expected": [
+        "Travel/Lisbon Trip Plan.md"
+      ],
+      "cited": [
+        "Travel/Lisbon Trip Plan.md"
+      ],
+      "model_cited": [
+        "Travel/Lisbon Trip Plan.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.8,
+      "answer": "According to the sources, the planned activities for the second day in Lisbon are:\n\n* Taking Tram 28 early in the morning before the crowds to visit the castle [1]\n* Visiting the tile museum in the afternoon [1]\n\nNo specific activities are mentioned for the morning, but it is suggested to visit the castle before the crowds."
+    },
+    {
+      "q": "What lessons did I learn from the mountain hut hike?",
+      "expected": [
+        "Travel/Mountain Hut Weekend.md"
+      ],
+      "cited": [
+        "Travel/Mountain Hut Weekend.md"
+      ],
+      "model_cited": [
+        "Travel/Mountain Hut Weekend.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.9,
+      "answer": "From the sources, it appears that you learned the following lessons from the mountain hut hike:\n\n* Start earlier to account for clouds building up [1].\n* Bring enough water, as two litres was not sufficient [1].\n* The knee felt fine on the descent due to the use of poles [1].\n\nThese lessons were not explicitly stated in the sources, but can be inferred from the information provided."
+    },
+    {
+      "q": "When is the boiler service due next?",
+      "expected": [
+        "Home/Apartment Maintenance.md"
+      ],
+      "cited": [
+        "Home/Apartment Maintenance.md"
+      ],
+      "model_cited": [
+        "Home/Apartment Maintenance.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.55,
+      "answer": "The gas boiler service is due next in October 2027. [1] According to [1], the last service was on October 14, 2026, and the next one is scheduled for October 2027."
+    },
+    {
+      "q": "How often should I water the snake plant?",
+      "expected": [
+        "Home/Houseplants Care.md"
+      ],
+      "cited": [
+        "Home/Houseplants Care.md"
+      ],
+      "model_cited": [
+        "Home/Houseplants Care.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.37,
+      "answer": "According to the sources, the snake plant should be watered every 3 to 4 weeks. [1] [1]"
+    },
+    {
+      "q": "How much is my monthly rent?",
+      "expected": [
+        "Home/Budget 2026.md"
+      ],
+      "cited": [
+        "Home/Budget 2026.md"
+      ],
+      "model_cited": [
+        "Home/Budget 2026.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.31,
+      "answer": "According to the sources, your monthly rent is $1,250. [1] [1]"
+    },
+    {
+      "q": "When do I have my Spanish conversation practice?",
+      "expected": [
+        "Learning/Spanish Practice.md",
+        "People/Contacts Overview.md"
+      ],
+      "cited": [
+        "People/Contacts Overview.md"
+      ],
+      "model_cited": [
+        "People/Contacts Overview.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.3,
+      "answer": "You have your Spanish conversation practice every Thursday at 19:00 with your tandem partner Carmen [3]."
+    },
+    {
+      "q": "What shutter speed rule should I use when shooting handheld?",
+      "expected": [
+        "Learning/Photography Basics.md"
+      ],
+      "cited": [
+        "Learning/Photography Basics.md"
+      ],
+      "model_cited": [
+        "Learning/Photography Basics.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.59,
+      "answer": "When shooting handheld, the recommended shutter speed is at least 1 divided by the focal length. [1] For example, at 50 mm, the shutter speed should be at least 1/50 s. [1] [1]"
+    },
+    {
+      "q": "What is my 10 km race goal?",
+      "expected": [
+        "Health/Running Plan.md"
+      ],
+      "cited": [
+        "Health/Running Plan.md"
+      ],
+      "model_cited": [
+        "Health/Running Plan.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.33,
+      "answer": "Your 10 km race goal is to run the race in under 60 minutes. [1] [1]"
+    },
+    {
+      "q": "What effect did late coffee have on my sleep?",
+      "expected": [
+        "Health/Sleep Log Insights.md"
+      ],
+      "cited": [
+        "Health/Sleep Log Insights.md"
+      ],
+      "model_cited": [
+        "Health/Sleep Log Insights.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.37,
+      "answer": "According to your notes, late coffee after 15:00 cost about 40 minutes of sleep. [1] [1]"
+    },
+    {
+      "q": "What is the idea for sharing tools with neighbours?",
+      "expected": [
+        "Ideas/Side Project Ideas.md"
+      ],
+      "cited": [
+        "Ideas/Side Project Ideas.md",
+        "Projects/Bike Repair Workshop.md"
+      ],
+      "model_cited": [
+        "Projects/Bike Repair Workshop.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 0.5,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.76,
+      "answer": "The idea for sharing tools with neighbors is to create a tool library, specifically a shelf in the community hall where neighbors can lend and borrow drills, ladders, and garden tools, with a simple sign-out sheet. [1] This can start with the tools from the Bike Repair Workshop, as mentioned in [3]."
+    },
+    {
+      "q": "Which months can't I use the hose at the allotment?",
+      "expected": [
+        "Projects/Community Garden.md"
+      ],
+      "cited": [
+        "Projects/Community Garden.md"
+      ],
+      "model_cited": [
+        "Projects/Community Garden.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.47,
+      "answer": "According to [5], the shared water tap is switched off from 1 November to 31 March to stop the pipe from freezing."
+    },
+    {
+      "q": "What should never be thrown on the heap?",
+      "expected": [
+        "Projects/Community Garden.md"
+      ],
+      "cited": [
+        "Books/The Quiet Orchard.md"
+      ],
+      "model_cited": [
+        "Books/The Quiet Orchard.md"
+      ],
+      "answerable": true,
+      "cited_expected": false,
+      "precision": 0.0,
+      "keyword_hit": false,
+      "said_not_found": false,
+      "seconds": 0.48,
+      "answer": "According to [1], the middle third of the book \"The Quiet Orchard\" drags, but it does not specify what should never be thrown on the heap."
+    },
+    {
+      "q": "How did the last restore drill go?",
+      "expected": [
+        "Projects/Home Server Setup.md"
+      ],
+      "cited": [
+        "Projects/Home Server Setup.md"
+      ],
+      "model_cited": [
+        "Projects/Home Server Setup.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": true,
+      "seconds": 0.48,
+      "answer": "According to [1], the last restore took 40 minutes for 120 GB, but the specific details of the drill used during the restore are not mentioned."
+    },
+    {
+      "q": "What was served for supper up at the hut?",
+      "expected": [
+        "Travel/Mountain Hut Weekend.md"
+      ],
+      "cited": [
+        "Travel/Mountain Hut Weekend.md"
+      ],
+      "model_cited": [
+        "Travel/Mountain Hut Weekend.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.33,
+      "answer": "According to [2], dinner at the hut consisted of barley soup and dumplings."
+    },
+    {
+      "q": "Which pot plant got sunburned?",
+      "expected": [
+        "Home/Houseplants Care.md"
+      ],
+      "cited": [
+        "Home/Houseplants Care.md"
+      ],
+      "model_cited": [
+        "Home/Houseplants Care.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.4,
+      "answer": "The Monstera got sunburned, specifically two leaves, last year due to direct afternoon sun. [2] [2]"
+    },
+    {
+      "q": "When do I swap the batteries in the fire detectors?",
+      "expected": [
+        "Home/Apartment Maintenance.md"
+      ],
+      "cited": [],
+      "model_cited": [],
+      "answerable": true,
+      "cited_expected": false,
+      "precision": 0.0,
+      "keyword_hit": false,
+      "said_not_found": true,
+      "seconds": 0.48,
+      "answer": "Unfortunately, I couldn't find the answer in the provided sources. The sources mention testing smoke alarm batteries on the first of each month, but they do not specify when to replace them."
+    },
+    {
+      "q": "How far is my longest weekly jog right now?",
+      "expected": [
+        "Health/Running Plan.md"
+      ],
+      "cited": [
+        "Health/Running Plan.md"
+      ],
+      "model_cited": [
+        "Health/Running Plan.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.45,
+      "answer": "According to your notes, your longest weekly jog is 8 km, as stated in [1] Running Plan > Weekly structure [1]."
+    },
+    {
+      "q": "When should I retire my trainers?",
+      "expected": [
+        "Health/Running Plan.md"
+      ],
+      "cited": [
+        "Health/Running Plan.md"
+      ],
+      "model_cited": [
+        "Health/Running Plan.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.33,
+      "answer": "According to source [1], you should replace your trainers after about 700 km."
+    },
+    {
+      "q": "Which part of the grammar still gives me trouble?",
+      "expected": [
+        "Learning/Spanish Practice.md"
+      ],
+      "cited": [
+        "Learning/Spanish Practice.md"
+      ],
+      "model_cited": [
+        "Learning/Spanish Practice.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.46,
+      "answer": "According to [1], the part of the grammar that still gives you trouble is the past tense, specifically the difference between pret\u00e9rito indefinido and imperfecto."
+    },
+    {
+      "q": "How many households receive the bulletin?",
+      "expected": [
+        "Projects/Neighborhood Newsletter.md"
+      ],
+      "cited": [
+        "Projects/Neighborhood Newsletter.md"
+      ],
+      "model_cited": [
+        "Projects/Neighborhood Newsletter.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.33,
+      "answer": "According to the Neighborhood Newsletter, approximately 180 households receive the bulletin. [1] [1]"
+    },
+    {
+      "q": "What did I overspend on in October?",
+      "expected": [
+        "Home/Budget 2026.md"
+      ],
+      "cited": [
+        "Home/Budget 2026.md"
+      ],
+      "model_cited": [
+        "Home/Budget 2026.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.44,
+      "answer": "You overspent on groceries in October, with the actual cost being 455 compared to the planned amount of 400. [1]"
+    },
+    {
+      "q": "What do I have to bring to sleep at the hut?",
+      "expected": [
+        "Travel/Mountain Hut Weekend.md"
+      ],
+      "cited": [
+        "Travel/Mountain Hut Weekend.md"
+      ],
+      "model_cited": [
+        "Travel/Mountain Hut Weekend.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.38,
+      "answer": "To sleep at the hut, you need to bring a sleeping bag liner, as it is required [1]."
+    },
+    {
+      "q": "What came out of the oven on Friday?",
+      "expected": [
+        "Daily/2026-11-21.md"
+      ],
+      "cited": [
+        "Daily/2026-11-21.md"
+      ],
+      "model_cited": [
+        "Daily/2026-11-21.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.42,
+      "answer": "According to the sources, the baked item that came out of the oven on Friday is a sourdough loaf. [2] [2]"
+    },
+    {
+      "q": "Who looks after the money for the plots?",
+      "expected": [
+        "People/Contacts Overview.md"
+      ],
+      "cited": [
+        "People/Contacts Overview.md"
+      ],
+      "model_cited": [
+        "People/Contacts Overview.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.36,
+      "answer": "According to the sources, Ines is the treasurer and keeps the plot fee records [2]."
+    },
+    {
+      "q": "How do I fix a noisy chain?",
+      "expected": [
+        "Projects/Bike Repair Workshop.md"
+      ],
+      "cited": [
+        "Projects/Bike Repair Workshop.md"
+      ],
+      "model_cited": [
+        "Projects/Bike Repair Workshop.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.8,
+      "answer": "To fix a squeaky chain, follow these steps:\n\n* Clean the chain first [1]\n* Apply a small drop of oil to each link [1]\n\nNote that the sources do not provide further instructions on how to fix a squeaky chain, only the general steps for cleaning and lubricating a chain."
+    },
+    {
+      "q": "What helped me drift off faster at night?",
+      "expected": [
+        "Health/Sleep Log Insights.md"
+      ],
+      "cited": [
+        "Health/Sleep Log Insights.md"
+      ],
+      "model_cited": [
+        "Health/Sleep Log Insights.md"
+      ],
+      "answerable": true,
+      "cited_expected": true,
+      "precision": 1.0,
+      "keyword_hit": true,
+      "said_not_found": false,
+      "seconds": 0.75,
+      "answer": "According to your notes, the following helped you drift off faster at night:\n\n* No screens after 22:30 [1]\n* A short walk after dinner [1]\n\nThese two habits, combined with maintaining a consistent wake-up time on weekends, contributed to your improved sleep."
+    },
+    {
+      "q": "What is my car insurance policy number?",
+      "expected": [],
+      "cited": [],
+      "model_cited": [],
+      "answerable": false,
+      "cited_expected": false,
+      "precision": 0.0,
+      "keyword_hit": null,
+      "said_not_found": true,
+      "seconds": 0.31,
+      "answer": "I could not find the car insurance policy number in the provided sources."
+    },
+    {
+      "q": "When is my dentist appointment?",
+      "expected": [],
+      "cited": [],
+      "model_cited": [],
+      "answerable": false,
+      "cited_expected": false,
+      "precision": 0.0,
+      "keyword_hit": null,
+      "said_not_found": true,
+      "seconds": 0.33,
+      "answer": "I could not find any information about a dentist appointment in the provided sources."
+    },
+    {
+      "q": "What did I think of the jazz concert last month?",
+      "expected": [],
+      "cited": [],
+      "model_cited": [],
+      "answerable": false,
+      "cited_expected": false,
+      "precision": 0.0,
+      "keyword_hit": null,
+      "said_not_found": true,
+      "seconds": 0.38,
+      "answer": "I couldn't find any information about your thoughts on the jazz concert last month in the provided sources."
+    },
+    {
+      "q": "What is the wifi password at my parents' house?",
+      "expected": [],
+      "cited": [],
+      "model_cited": [],
+      "answerable": false,
+      "cited_expected": false,
+      "precision": 0.0,
+      "keyword_hit": null,
+      "said_not_found": true,
+      "seconds": 0.42,
+      "answer": "I couldn't find any information about the wifi password at your parents' house in the provided sources."
+    }
+  ]
+}
